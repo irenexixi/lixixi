@@ -2,7 +2,7 @@
   <div class="banner-container">
     <canvas ref="canvas" class="banner-canvas"></canvas>
     <div class="banner-content">
-      <h1 class="main-title">Li XiXi 站点</h1>
+      <h1 class="main-title">AI + 前端</h1>
       <h2 class="sub-title">AI 不会取代前端，但会用 AI 的前端会取代不用 AI 的前端。</h2>
     </div>
   </div>
